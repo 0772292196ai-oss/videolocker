@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "file": "VideoLocker-Setup.exe",
+  "size": 81792673,
+  "sha256": "d62bd77c51450c4c8f30ba92e05eda6256beadd56b07d61fcc6bfbe3c1f1d43b",
+  "signature": "qfnxjPURA2VhcdSSLeYFEdkPH4rGtuMVKMUFe6JiwrM424eRe9ntV/2K5jClg036k9wUXk7P9ZO8fgBgbkSaAg==",
+  "parts": [
+    {
+      "name": "VideoLocker-Setup.exe.001",
+      "size": 9437184,
+      "sha256": "4c76fbb71fa578f5fcb9a410dc361062dfb91cd34c507b3e35eb6da2fe705aca"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.002",
+      "size": 9437184,
+      "sha256": "327633f0a1f936d9d7f58b0a6f2539ce5f2994071527f26e3b2296d13eef4839"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.003",
+      "size": 9437184,
+      "sha256": "ecd08db5aca6e5f9bfddc219c29e3a5eebc756c07986ddd6b2069fdce8347f0b"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.004",
+      "size": 9437184,
+      "sha256": "5f669907d61eb407d6b38fb2f7df2bb47fbf58cbfad2c855780c3f22af66b91f"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.005",
+      "size": 9437184,
+      "sha256": "b036c7da621cd64a16ec0481b57b269e6f840c23bdf80f09296ba33c73452371"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.006",
+      "size": 9437184,
+      "sha256": "92aec539832822d4ee87f86854939f20f70dc81fa99c04e8ef527a06c2ea26fc"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.007",
+      "size": 9437184,
+      "sha256": "1ec65ce9a2645b49f93633a69ea4044d1ad936fc5e4449902a928fb37e7f1f86"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.008",
+      "size": 9437184,
+      "sha256": "0603f91339f1ade27ac73c84d49202552827560684ea2e14f296c55235138835"
+    },
+    {
+      "name": "VideoLocker-Setup.exe.009",
+      "size": 6295201,
+      "sha256": "79ef14fa9c094f0317b298939bb619df61d3e442be1dd93655a9a17980ce460e"
+    }
+  ]
+}
